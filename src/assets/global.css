@@ -1,0 +1,15 @@
+:root{
+    color-scheme: light dark;
+
+    --background-color-primary: light-dark(#FFFFFF, #202020);
+    --background-color-secondary: light-dark(#EEEEEE, #292929);
+    --background-color-accent: light-dark(#0055d4, #3772ca);
+
+    --text-color-primary: #000000;
+    --text-color-secondary: #000000;
+}
+
+body{
+    background-color: var(--background-color-primary);
+    color: var(--text-color-primary);
+}
