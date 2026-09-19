@@ -1,15 +1,88 @@
-:root{
+:root {
     color-scheme: light dark;
 
-    --background-color-primary: light-dark(#FFFFFF, #202020);
-    --background-color-secondary: light-dark(#EEEEEE, #292929);
-    --background-color-accent: light-dark(#0055d4, #3772ca);
+    --accent-color: light-dark(#0055d4, #3772ca);
 
-    --text-color-primary: #000000;
-    --text-color-secondary: #000000;
+    --background-color-primary: light-dark(#f0f0f0, #202020);
+    --background-color-secondary: light-dark(#ececec, #2c2c2c);
+
+    --text-color-primary: light-dark(#202020, #f0f0f0);
+    --text-color-secondary: light-dark(#2c2c2c, #ececec);
 }
 
-body{
+html {
+    scroll-behavior: smooth;
+}
+body {
     background-color: var(--background-color-primary);
     color: var(--text-color-primary);
+}
+
+.container .container-primary {
+    background-color: var(--background-color-primary);
+}
+.container-secondary {
+    background-color: var(--background-color-secondary);
+}
+.container-accent {
+    background-color: var(--background-color-accent);
+}
+.content-margin {
+    margin: 0% 10%;
+}
+.content-padding {
+    padding: 2em 0em;
+}
+
+.center-content-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.center-content-horizontal-column {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.center-content-vertical-column {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.center-content-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.center-content-vertical-row {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.center-content-horizontal-row {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.card {
+    border: 3px;
+    border-style: solid;
+    border-radius: 1em;
+    border-color: var(--accent-color);
+    padding: 1em;
+    min-width: 200px;
+    max-width: 300px;
+    min-height: 200px;
+    max-height: 300px;
+}
+
+.no-select {
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
 }
